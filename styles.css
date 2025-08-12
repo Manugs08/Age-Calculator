@@ -111,6 +111,8 @@ img{
     .calculator-container{
         padding-right: 30px;
         border-bottom-right-radius: 100px;
+        transform: scale(1.2);
+        margin-top: 80px;
     }
     .date-container{
         padding-bottom: 20px;
