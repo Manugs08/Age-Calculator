@@ -16,7 +16,7 @@ body{
     --Grey500: hsl(0, 1%, 44%);
     --Black: hsl(0, 0%, 0%);
     font-family: "Poppins", sans-serif;
-    background-color: var(--Grey200);
+    background-color: var(--Grey100);
     display: flex;
 }
 
