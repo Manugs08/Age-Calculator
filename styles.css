@@ -1,0 +1,124 @@
+
+*{
+    box-sizing: border-box;
+}
+body,div,input,button,img,p,span{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    --Purple500: hsl(259, 100%, 65%);
+    --Red400: hsl(0, 100%, 67%);
+    --White: hsl(0, 100%, 100%);
+    --Grey100: hsl(0, 0%, 94%);
+    --Grey200: hsl(0, 0%, 86%);
+    --Grey500: hsl(0, 1%, 44%);
+    --Black: hsl(0, 0%, 0%);
+    font-family: "Poppins", sans-serif;
+    background-color: var(--Grey200);
+    display: flex;
+}
+
+.calculator-container{
+    margin: 50px auto;
+    background-color: var(--White);
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    border-radius: 20px;
+    border-bottom-right-radius: 70px;
+    gap:20px
+}
+
+.date-container{
+    display: flex;
+    gap:15px;
+    justify-content: center;
+    border-bottom: 1px solid var(--Grey500);
+    padding-bottom: 50px;
+    position: relative;
+}
+.input-container{
+    display: flex;
+    flex-direction: column;
+    gap:5px
+}
+label{
+    font-size: .8rem;
+    color:var(--Grey500);
+    font-weight: 700;
+}
+input{
+    width: 80px;
+    padding: 10px;
+    border:1px solid var(--Grey500);
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    outline: none;
+}
+
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none;
+}
+input:focus{
+    border:1px solid var(--Purple500)
+}
+
+.red{
+    border: 1px solid var(--Red400);
+}
+.red:focus{
+    border: 1px solid var(--Red400);
+}
+.labelRed{
+    color:var(--Red400);
+}
+.warning{
+    color:var(--Red400);
+    font-size: .5rem;
+    position: absolute;
+    bottom: 0;
+}
+p{
+    font-size: 3.1rem;
+    font-weight: 800;
+}
+span{
+    color: var(--Purple500);
+}
+.btn{
+    position: absolute;
+    bottom: -25%;
+    background-color: var(--Purple500);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+
+}
+.btn:hover{
+    background-color: var(--Black);
+}
+img{
+    transform: scale(.45)
+}
+
+
+@media (min-width:48rem) {
+    .calculator-container{
+        padding-right: 30px;
+        border-bottom-right-radius: 100px;
+    }
+    .date-container{
+        padding-bottom: 20px;
+        padding-right: 60px;
+    }
+    .btn{
+        right: -5%;
+        bottom: -35%;
+        transform: scale(1.2);
+    }
+}
